@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shuo's Homepage</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --bg-gradient-start: #f5f7ff;
+      --bg-gradient-end: #fdfbff;
+      --accent: #3b82f6;   /* 柔和一点的蓝色 */
+      --text-main: #1f2933;
+      --text-sub: #6b7280;
+      --card-bg: #ffffff;
+      --badge-bg: #eff6ff;
+      --badge-border: #bfdbfe;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(
+        135deg,
+        var(--bg-gradient-start),
+        var(--bg-gradient-end)
+      );
+      color: var(--text-main);
+    }
+
+    .page-wrapper {
+      width: 100%;
+      max-width: 960px;
+      padding: 24px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+    }
+
+    @media (min-width: 768px) {
+      .card {
+        padding: 32px 32px;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 28px;
+      }
+    }
+
+    .header {
+      margin-bottom: 18px;
+    }
+
+    .name-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .name {
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .tagline {
+      font-size: 0.95rem;
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #e0edff;
+      border: 1px solid #bfdbfe;
+    }
+
+    .subtitle {
+      margin-top: 6px;
+      font-size: 0.98rem;
+      color: var(--text-sub);
+    }
+
+    .section-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-main);
+    }
+
+    .section-title span {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .section {
+      margin-top: 18px;
+    }
+
+    .section p {
+      font-size: 0.96rem;
+      line-height: 1.7;
+      color: var(--text-sub);
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .pill {
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      border: 1px solid var(--badge-border);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .highlight {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .right-col {
+      margin-top: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .right-col {
+        margin-top: 0;
+        border-left: 1px dashed rgba(148, 163, 184, 0.6);
+        padding-left: 22px;
+      }
+    }
+
+    .project-card {
+      margin-bottom: 16px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #f9fafb;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+    }
+
+    .project-title {
+      font-size: 0.97rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .project-desc {
+      font-size: 0.9rem;
+      color: var(--text-sub);
+      line-height: 1.6;
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 0.85rem;
+      color: #9ca3af;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="card">
+      <div class="layout">
+        <!-- 左侧：自我介绍与兴趣 -->
+        <div>
+          <header class="header">
+            <div class="name-row">
+              <div class="name">Shuo</div>
+              <div class="tagline">student · football lover · gamer</div>
+            </div>
+            <div class="subtitle">
+              做一点认真的科研，也留点时间给球场和峡谷。
+            </div>
+          </header>
+
+          <section class="section">
+            <div class="section-title">
+              <span></span> 关于我
+            </div>
+            <p>
+              现在在读研究生，一边啃数理和算法，一边折腾最优传输、生成模型之类的东西。
+              日常状态大概是：白天和 loss 打架，晚上跟队友排位。
+            </p>
+          </section>
+
+          <section class="section">
+            <div class="section-title">
+              <span></span> 兴趣爱好
+            </div>
+            <p>
+              <span class="highlight">⚽ 足球</span> 是刚需，最喜欢
+              <span class="highlight">C 罗</span> 的那种极致自律和求胜欲。  
+              游戏方面常驻在
+              <span class="highlight">《英雄联盟》</span>，一直很喜欢
+              <span class="highlight">Faker</span>，操作以外，更欣赏的是他那么久以来的专注和心态。
+            </p>
+            <div class="pill-list">
+              <div class="pill">C罗信徒</div>
+              <div class="pill">Faker 粉丝</div>
+              <div class="pill">LOL 中单 / 观众二合一</div>
+            </div>
+          </section>
+        </div>
+
+        <!-- 右侧：科研 / 项目 -->
+        <div class="right-col">
+          <section class="section">
+            <div class="section-title">
+              <span></span> 科研 & 项目
+            </div>
+
+            <div class="project-card">
+              <div class="project-title">OT-Flow 相关研究</div>
+              <div class="project-desc">
+                在做基于 <span class="highlight">OT-Flow</span> 的最优传输路径建模，
+                一边读理论（Benamou–Brenier、连续 OT 等），一边改代码、调
+                正则和权重，看不同设置下流场轨迹如何变化。
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-title">Reversible Sampling for Ising</div>
+              <div class="project-desc">
+                针对 Ising 模型尝试可逆采样方案，希望在保证采样质量的前提下，
+                让「从噪声到结构」这条路径尽量可解释、可视化。  
+                简单说，就是想让采样过程既好用，又好“看懂”。
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-title">未来方向</div>
+              <div class="project-desc">
+                会继续沿着「最优传输 × 生成模型 × 可视化」这条线往下走，
+                也对和物理模型、能量模型结合的方向保持好奇。
+              </div>
+            </div>
+          </section>
+
+          <div class="footer">
+            这只是一个起点，以后会慢慢把更多东西搬上来。
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
